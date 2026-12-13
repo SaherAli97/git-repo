@@ -16,7 +16,7 @@ public class BookingApiTest {
                 .when()
                 .get("/booking")
                 .then()
-                .statusCode(201)
+                .statusCode(200)
                 .body("size()", greaterThan(0));
     }
 }
