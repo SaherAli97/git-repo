@@ -1,4 +1,4 @@
-package com.saher.api;
+package booking.saher.api;
 
 import org.testng.annotations.Test;
 
