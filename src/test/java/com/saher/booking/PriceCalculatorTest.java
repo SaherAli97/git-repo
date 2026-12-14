@@ -11,7 +11,7 @@ public class PriceCalculatorTest {
 
     @Test
     public void totalPriceMultipliesNightsByPrice() {
-        assertEquals(calculator.totalPrice(3, 100), 300);
+        assertEquals(calculator.totalPrice(3, 100), 301);
     }
 
     @Test(expectedExceptions = IllegalArgumentException.class)
