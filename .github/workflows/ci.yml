@@ -1,4 +1,4 @@
-name: API tests
+name: Tests
 
 on:
   push:
@@ -23,3 +23,12 @@ jobs:
 
       - name: Run tests
         run: mvn -B test
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifcat@v7
+        with:
+          name: test-reports
+          path: target/surefire-reports/
+          retention-days: 7
+
